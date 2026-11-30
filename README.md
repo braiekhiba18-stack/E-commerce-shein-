@@ -37,7 +37,12 @@ The dashboard provides a comprehensive overview of sales performance, helping us
 ## 📷 Dashboard Preview
 Add your dashboard screenshot here:
 
-`![Sales Overview Dashboard](dashboard.png)`
+<img width="1006" height="593" alt="image" src="https://github.com/user-attachments/assets/11af6623-e376-4ef7-9581-6b9112b1c7b7" />
+<img width="1004" height="557" alt="image" src="https://github.com/user-attachments/assets/1cf68bf0-aeab-4ef1-b2a2-fba259a5bdae" />
+<img width="979" height="576" alt="image" src="https://github.com/user-attachments/assets/3b9d6e78-a8ed-4a4f-b33d-ab3dc4d49167" />
+
+
+
 
 ## 💡 Key Insights
 The dashboard helps identify:
