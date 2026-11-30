@@ -1,6 +1,8 @@
 # 📊 Sales Overview Dashboard – Power BI
 
 ## 📌 Project Overview
+<img width="1535" height="816" alt="image" src="https://github.com/user-attachments/assets/6e1d7680-b0fe-42bb-8be3-7fec433413ae" />
+
 This project presents an interactive **Sales Overview Dashboard** developed using Power BI, with data sourced from SQL Server.
 
 The dashboard provides a comprehensive overview of sales performance, helping users monitor key business indicators and identify sales trends across different categories, countries, and years.
